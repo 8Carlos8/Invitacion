@@ -57,12 +57,12 @@ const EVENT_CONFIG = deepFreeze({
     heroImage: "assets/fotoEjemplo.jpeg", // Opcional: "assets/retrato.webp".
     heroImageAlt: "Retrato de la quinceañera",
     gallery: [
-      { src: "assets/fotoEjemplo.jpeg", alt: "Mi sesión de XV" },
-      { src: "assets/fotoEjemplo.jpeg", alt: "Mi sesión de XV2" },
-      { src: "assets/fotoEjemplo.jpeg", alt: "Mi sesión de XV3" },
-      { src: "assets/fotoEjemplo.jpeg", alt: "Mi sesión de XV4" },
-      { src: "assets/fotoEjemplo.jpeg", alt: "Mi sesión de XV5" },
-      { src: "assets/fotoEjemplo.jpeg", alt: "Mi sesión de XV6" },
+      { src: "assets/foto1.jpeg", alt: "Mi sesión de XV" },
+      { src: "assets/foto2.jpeg", alt: "Mi sesión de XV" },
+      { src: "assets/foto3.jpeg", alt: "Mi sesión de XV" },
+      { src: "assets/foto4.jpeg", alt: "Mi sesión de XV" },
+      { src: "assets/foto5.jpeg", alt: "Mi sesión de XV" },
+      { src: "assets/foto6.jpeg", alt: "Mi sesión de XV" },
     ],
   },
 
