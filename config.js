@@ -29,7 +29,7 @@ const EVENT_CONFIG = deepFreeze({
   location: {
     name: "Mi domicilio",
     address:
-      "Av. Alvaro Obregón 9, Llano Grande, Tlanalapan, 74122 San Rafael Tlanalapan, Pue.",
+      "Av. Alvaro Obregón 6, Llano Grande, Tlanalapan, 74122 San Rafael Tlanalapan, Pue.",
     coordinates: { lat: 19.288049, lng: -98.453694 },
     mapsUrl: "https://maps.app.goo.gl/kXusXw3CKgfYARxe7",
   },
