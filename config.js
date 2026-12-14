@@ -116,7 +116,7 @@ const EVENT_CONFIG = deepFreeze({
 
   copy: {
     documentDescription:
-      "Te invito a celebrar mis XV años el 9 de enero de 2027 a las 5:00 p. m. Lugar por confirmar.",
+      "Te invito a celebrar mis XV años el 9 de enero de 2027 a las 5:00 p. m.",
     preview: "Modo vista previa · Datos de ejemplo",
     gateEyebrow: "HAY MOMENTOS QUE SE GUARDAN PARA SIEMPRE",
     gateTitle: "Y este, quiero vivirlo contigo.",
