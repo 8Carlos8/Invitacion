@@ -122,38 +122,49 @@
     });
     $("#location-name").textContent = config.location.name;
     $("#location-address").textContent = config.location.address;
+
+    $("#location-celebration-name").textContent =
+      config.locationCelebration.name;
+    $("#location-celebration-address").textContent =
+      config.locationCelebration.address;
     populateMaps();
     populateItinerary();
     populateImages();
   }
 
   function populateMaps() {
-    const coords = config.location.coordinates;
-    const validCoordinates =
-      coords &&
-      Number.isFinite(coords.lat) &&
-      Math.abs(coords.lat) <= 90 &&
-      Number.isFinite(coords.lng) &&
-      Math.abs(coords.lng) <= 180;
-    const urls = [];
-    if (validCoordinates) {
-      const point = `${coords.lat},${coords.lng}`;
-      urls.push([
-        config.copy.maps,
-        `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(point)}`,
-      ]);
-    } else {
-      const mapsUrl = httpsUrl(config.location.mapsUrl);
-      if (mapsUrl) urls.push([config.copy.maps, mapsUrl]);
+    const mapsUrl = [
+      [
+        config.locationCelebration?.mapsUrl,
+        "#map-links-celebration",
+        config.copy.mapsCelebration,
+      ],
+      [config.location?.mapsUrl, "#map-links", config.copy.maps],
+    ];
+
+    for (const [rawUrl, selector, label] of mapsUrl) {
+      const container = $(selector);
+      const url = httpsUrl(rawUrl);
+
+      if (!container) continue;
+
+      container.replaceChildren();
+
+      if (url) {
+        const link = element(
+          "a",
+          label || config.copy.maps || "ver mapa",
+          "map-link",
+        );
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        container.append(link);
+        container.hidden = false;
+      } else {
+        container.hidden = true;
+      }
     }
-    for (const [label, url] of urls) {
-      const link = element("a", label, "map-link");
-      link.href = url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      $("#map-links").append(link);
-    }
-    $("#map-links").hidden = urls.length === 0;
   }
 
   function populateItinerary() {

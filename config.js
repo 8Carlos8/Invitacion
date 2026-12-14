@@ -27,11 +27,19 @@ const EVENT_CONFIG = deepFreeze({
   },
 
   location: {
-    name: "Mi domicilio",
+    name: "Salón de Eventos El Arisbayo/Campestre",
     address:
-      "Av. Alvaro Obregón 6, Llano Grande, Tlanalapan, 74122 San Rafael Tlanalapan, Pue.",
-    coordinates: { lat: 19.288049, lng: -98.453694 },
-    mapsUrl: "https://maps.app.goo.gl/kXusXw3CKgfYARxe7",
+      "74000, Ignacio José Allende 7, Col la Ciénega, San Martín Texmelucan de Labastida, Pue.",
+    // coordinates: { lat: 19.284703402194904, lng: -98.44783921273222 },
+    mapsUrl: "https://maps.app.goo.gl/3UMVY1gE58WdJZrL6",
+  },
+
+  locationCelebration: {
+    name: "Capilla Fraccionamiento Estrella",
+    address:
+      "Llano Grande, El Angel, Tlanalapan, 74122 San Rafael Tlanalapan, Pue.",
+    // coordinates: { lat: 19.2902793, lng: -98.4546367 },
+    mapsUrl: "https://maps.app.goo.gl/arF8TLZ2y4WKPzXu5",
   },
 
   itinerary: [
@@ -132,9 +140,11 @@ const EVENT_CONFIG = deepFreeze({
     detailsEyebrow: "RESERVA ESTE MOMENTO",
     detailsTitle: "Nuestra cita",
     dateLabel: "Cuándo",
-    locationLabel: "Dónde",
+    locationLavbelCelebration: "Celebración Eucarística",
+    locationLabel: "Salón",
     timeZoneLabel: "",
-    maps: "Google Maps",
+    mapsCelebration: "Capilla",
+    maps: "Salón de Eventos",
     itineraryEyebrow: "ASÍ LO VIVIREMOS",
     itineraryTitle: "Momentos especiales",
     galleryEyebrow: "PEDACITOS DE MI HISTORIA",
